@@ -1,14 +1,4 @@
-<html><head></head><body><h1><span>Функциональные требования — Password Generator (KeyForge)</span></h1><h2><span>1. Описание проекта</span></h2><p><span>Password Generator (KeyForge) — веб-приложение для создания случайных паролей и парольных фраз (Passphrase) с возможностью настройки параметров генерации.</span></p><p><span>Приложение разрабатывается на React и TypeScript с использованием архитектурного подхода, основанного на Feature-Sliced Design (FSD).</span></p><p><span>Проект разрабатывается одним разработчиком.</span></p><p><span>Основные возможности приложения:</span></p><ul><li><p><span>Генерация случайных паролей.</span></p></li><li><p><span>Настройка длины пароля.</span></p></li><li><p><span>Выбор категорий символов.</span></p></li><li><p><span>Копирование сгенерированного результата.</span></p></li><li><p><span>Переключение светлой и тёмной темы.</span></p></li><li><p><span>Генерация парольных фраз (Passphrase).</span></p></li></ul><h2><span>2. Основные функциональные требования</span></h2><h3><span>FR-01. Генерация пароля</span></h3><p><span>Система должна генерировать случайный пароль с использованием криптографически стойкого генератора случайных чисел.</span></p><p><span>Основные возможности:</span></p><ul><li><p><span>Генерация пароля по нажатию кнопки.</span></p></li><li><p><span>Создание нового пароля при повторном нажатии.</span></p></li><li><p><span>Отображение результата пользователю.</span></p></li><li><p><span>Использование выбранных параметров генерации.</span></p></li><li><p><span>Использование Web Crypto API (</span><code><span>crypto.getRandomValues()</span></code><span>).</span></p></li></ul><p><span>Подробное описание: </span><a href="https://github.com/JUSUKE-MOMENT/project/wiki/Feature-Password-Generation"><span>Генерация пароля</span></a></p><p><strong><span>Связь с WBS:</span></strong><span> 3.1, 3.4.</span></p><h3><span>FR-02. Настройка длины пароля</span></h3><p><span>Система должна позволять пользователю изменять длину генерируемого пароля.</span></p><p><span>Основные возможности:</span></p><ul><li><p><span>Выбор длины пароля от 8 до 64 символов.</span></p></li><li><p><span>Отображение выбранного значения.</span></p></li><li><p><span>Проверка допустимого диапазона.</span></p></li><li><p><span>Генерация пароля указанной длины.</span></p></li><li><p><span>Сохранение остальных параметров при изменении длины.</span></p></li></ul><p><span>Подробное описание: </span><a href="https://github.com/JUSUKE-MOMENT/project/wiki/Feature-Password-Length"><span>Настройка длины</span></a></p><p><strong><span>Связь с WBS:</span></strong><span> 3.2.</span></p><h3><span>FR-03. Настройка набора символов</span></h3><p><span>Пользователь должен иметь возможность выбирать типы символов, используемых при генерации пароля.</span></p><p><span>Поддерживаемые категории:</span></p><ul><li><p><span>Заглавные латинские буквы (</span><code><span>A-Z</span></code><span>).</span></p></li><li><p><span>Строчные латинские буквы (</span><code><span>a-z</span></code><span>).</span></p></li><li><p><span>Цифры (</span><code><span>0-9</span></code><span>).</span></p></li><li><p><span>Специальные символы.</span></p></li></ul><p><span>Основные возможности:</span></p><ul><li><p><span>Независимое включение и отключение категорий.</span></p></li><li><p><span>Генерация пароля с использованием выбранных категорий.</span></p></li><li><p><span>Обеспечение присутствия каждой выбранной категории, если длина пароля позволяет.</span></p></li><li><p><span>Предотвращение генерации при отключении всех категорий.</span></p></li></ul><p><span>Подробное описание: </span><a href="https://github.com/JUSUKE-MOMENT/project/wiki/Feature-Character-Settings"><span>Настройка символов</span></a></p><p><strong><span>Связь с WBS:</span></strong><span> 3.3.</span></p><h3><span>FR-04. Копирование пароля</span></h3><p><span>Система должна предоставлять возможность копирования сгенерированного пароля или парольной фразы в буфер обмена.</span></p><p><span>Основные возможности:</span></p><ul><li><p><span>Копирование по нажатию кнопки.</span></p></li><li><p><span>Использование Clipboard API (</span><code><span>navigator.clipboard.writeText()</span></code><span>).</span></p></li><li><p><span>Уведомление об успешном копировании.</span></p></li><li><p><span>Обработка ошибок доступа к буферу обмена.</span></p></li><li><p><span>Предотвращение копирования при отсутствии результата.</span></p></li><li><p><span>Повторное копирование без повторной генерации.</span></p></li></ul><p><span>Подробное описание: </span><a href="https://github.com/JUSUKE-MOMENT/project/wiki/Feature-Password-Copy"><span>Копирование пароля</span></a></p><p><strong><span>Связь с WBS:</span></strong><span> 3.5.</span></p><h3><span>FR-05. Переключение темы</span></h3><p><span>Система должна поддерживать переключение между светлой и тёмной темами интерфейса.</span></p><p><span>Основные возможности:</span></p><ul><li><p><span>Переключение темы по нажатию кнопки.</span></p></li><li><p><span>Применение соответствующих стилей.</span></p></li><li><p><span>Использование анимации переключения при поддержке View Transitions API.</span></p></li><li><p><span>Корректное переключение темы без поддержки анимации.</span></p></li><li><p><span>Сохранение выбранной темы при повторном открытии приложения (планируемое улучшение).</span></p></li></ul><p><span>Подробное описание: </span><a href="https://github.com/JUSUKE-MOMENT/project/wiki/Feature-Theme-Switcher"><span>Переключение темы</span></a></p><p><strong><span>Связь с WBS:</span></strong><span> 2.2.</span></p><h3><span>FR-06. Генерация парольных фраз (Passphrase)</span></h3><p><span>Система должна предоставлять возможность генерации парольных фраз из случайно выбранных слов.</span></p><p><span>Passphrase представляет собой последовательность случайных слов, объединённых выбранным разделителем.</span></p><p><span>Основные возможности:</span></p><ul><li><p><span>Переключение между режимами Password и Passphrase.</span></p></li><li><p><span>Настройка количества слов от 3 до 8.</span></p></li><li><p><span>Выбор разделителя между словами.</span></p></li><li><p><span>Генерация случайных слов из подготовленного словаря.</span></p></li><li><p><span>Использование Web Crypto API для случайного выбора слов.</span></p></li><li><p><span>Отображение сгенерированной парольной фразы.</span></p></li><li><p><span>Копирование парольной фразы в буфер обмена.</span></p></li><li><p><span>Обработка некорректных параметров генерации.</span></p></li><li><p><span>Корректное отображение длинных парольных фраз.</span></p></li></ul><p><span>Для безопасной генерации должен использоваться достаточно большой словарь слов и равномерный случайный выбор без систематического смещения вероятностей.</span></p><p><span>Подробное описание: </span><a href="https://github.com/JUSUKE-MOMENT/project/wiki/Feature-Passphrase-Generation"><span>Генерация Passphrase</span></a></p><p><strong><span>Связь с WBS:</span></strong><span> 3.6.</span></p><h2><span>3. Архитектурное соответствие</span></h2><p><span>Функциональные требования распределяются по компонентам существующей FSD-подобной архитектуры проекта.</span></p>
-Требование | Компонент
--- | --
-FR-01 | features/PasswordGenerator
-FR-02 | features/PasswordGenerator
-FR-03 | features/PasswordGenerator
-FR-04 | features/PasswordGenerator
-FR-05 | features/ThemeSwitcher
-FR-06 | features/PasswordGenerator
-
-<p><a href="https://github.com/JUSUKE-MOMENT/project/issues"><span>Бэклог проекта — GitHub Issues</span></a></p><h2><span>7. Заключение</span></h2><p><span>Функциональные требования KeyForge определяют основные возможности веб-приложения для генерации случайных паролей и парольных фраз.</span></p><p><span>Требования согласованы с существующей архитектурой проекта, структурной декомпозицией WBS и запланированными задачами разработки.</span></p><p><span>Основной приоритет проекта — реализация безопасной генерации паролей с возможностью настройки параметров.</span></p><p><span>Генерация Passphrase является дополнительной функциональностью, расширяющей возможности приложения.</span></p><p><span>Разработка ведётся одним разработчиком с использованием GitHub Issues, GitHub Projects и Git Flow.</span></p></body></html># Функциональные требования — Password Generator (KeyForge)
+# Функциональные требования — Password Generator (KeyForge)
 
 ## 1. Описание проекта
 
@@ -39,7 +29,7 @@ Password Generator (KeyForge) — веб-приложение для созда�
 - Использование выбранных параметров генерации.
 - Использование Web Crypto API (`crypto.getRandomValues()`).
 
-Подробное описание: [[Генерация пароля](https://github.com/JUSUKE-MOMENT/project/wiki/Feature-Password-Generation)](https://github.com/JUSUKE-MOMENT/project/wiki/Feature-Password-Generation)
+Подробное описание: [Генерация пароля](Feature-Password-Generation)
 
 **Связь с WBS:** 3.1, 3.4.
 
@@ -54,7 +44,7 @@ Password Generator (KeyForge) — веб-приложение для созда�
 - Генерация пароля указанной длины.
 - Сохранение остальных параметров при изменении длины.
 
-Подробное описание: [[Настройка длины](https://github.com/JUSUKE-MOMENT/project/wiki/Feature-Password-Length)](https://github.com/JUSUKE-MOMENT/project/wiki/Feature-Password-Length)
+Подробное описание: [Настройка длины](Feature-Password-Length)
 
 **Связь с WBS:** 3.2.
 
@@ -74,7 +64,7 @@ Password Generator (KeyForge) — веб-приложение для созда�
 - Обеспечение присутствия каждой выбранной категории, если длина пароля позволяет.
 - Предотвращение генерации при отключении всех категорий.
 
-Подробное описание: [[Настройка символов](https://github.com/JUSUKE-MOMENT/project/wiki/Feature-Character-Settings)](https://github.com/JUSUKE-MOMENT/project/wiki/Feature-Character-Settings)
+Подробное описание: [Настройка символов](Feature-Character-Settings)
 
 **Связь с WBS:** 3.3.
 
@@ -90,7 +80,7 @@ Password Generator (KeyForge) — веб-приложение для созда�
 - Предотвращение копирования при отсутствии результата.
 - Повторное копирование без повторной генерации.
 
-Подробное описание: [[Копирование пароля](https://github.com/JUSUKE-MOMENT/project/wiki/Feature-Password-Copy)](https://github.com/JUSUKE-MOMENT/project/wiki/Feature-Password-Copy)
+Подробное описание: [Копирование пароля](Feature-Password-Copy)
 
 **Связь с WBS:** 3.5.
 
@@ -105,7 +95,7 @@ Password Generator (KeyForge) — веб-приложение для созда�
 - Корректное переключение темы без поддержки анимации.
 - Сохранение выбранной темы при повторном открытии приложения (планируемое улучшение).
 
-Подробное описание: [[Переключение темы](https://github.com/JUSUKE-MOMENT/project/wiki/Feature-Theme-Switcher)](https://github.com/JUSUKE-MOMENT/project/wiki/Feature-Theme-Switcher)
+Подробное описание: [Переключение темы](Feature-Theme-Switcher)
 
 **Связь с WBS:** 2.2.
 
@@ -128,7 +118,7 @@ Passphrase представляет собой последовательнос�
 
 Для безопасной генерации должен использоваться достаточно большой словарь слов и равномерный случайный выбор без систематического смещения вероятностей.
 
-Подробное описание: [[Генерация Passphrase](https://github.com/JUSUKE-MOMENT/project/wiki/Feature-Passphrase-Generation)](https://github.com/JUSUKE-MOMENT/project/wiki/Feature-Passphrase-Generation)
+Подробное описание: [Генерация Passphrase](Feature-Passphrase-Generation)
 
 **Связь с WBS:** 3.6.
 
@@ -151,9 +141,9 @@ Passphrase представляет собой последовательнос�
 
 Логика генерации паролей и парольных фраз относится к `features/PasswordGenerator/model`, а элементы пользовательского интерфейса — к `features/PasswordGenerator/ui`.
 
-Для генерации случайных значений используется Web Crypto API.
+Для генерации случайных значений планируется использование Web Crypto API.
 
-Для копирования результатов используется Clipboard API.
+Для копирования результатов планируется использование Clipboard API.
 
 Серверная часть и база данных для реализации основных функций приложения не требуются.
 
@@ -223,7 +213,7 @@ Passphrase представляет собой последовательнос�
 | 4.2 | Проверка безопасности | Must have |
 | 4.3 | Проверка совместимости | Should have |
 
-[[Бэклог проекта — GitHub Issues](https://github.com/JUSUKE-MOMENT/project/issues)](https://github.com/JUSUKE-MOMENT/project/issues)
+[Бэклог проекта — GitHub Issues](https://github.com/JUSUKE-MOMENT/project/issues)
 
 ## 7. Заключение
 

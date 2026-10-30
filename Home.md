@@ -18,6 +18,7 @@ Password Generator — веб-приложение для создания сл�
 - [Процесс разработки (Development)](Development)
 - [Функциональные требования (Requirements)](Requirements)
 - [Нефункциональные требования](Non‐functional‐requirements)
+- [Архитектура проекта (HLD)](Architecture)
 
 ## Участники
 

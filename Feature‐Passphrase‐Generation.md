@@ -74,7 +74,7 @@
 - [Функциональные требования (Requirements)](Requirements)
 - [Структурная декомпозиция (WBS)](WBS)
 - [Архитектура (Architecture)](Architecture)
-- [Копирование результата (FR-04)](Feature-Password-Copy)
+- [Копирование результата (FR-04)](Feature‐Password‐Copy)
 
 ## 5. Критерии готовности функции
 

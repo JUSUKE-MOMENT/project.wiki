@@ -16,6 +16,7 @@ Password Generator — веб-приложение для создания сл�
 - [Stakeholders](Stakeholders)
 - [Команда проекта (Team)](Team)
 - [Процесс разработки (Development)](Development)
+- [Функциональные требования (Requirements)](Requirements)
 
 ## Участники
 

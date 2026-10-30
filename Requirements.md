@@ -23,7 +23,7 @@ Password Generator (KeyForge) — веб-приложение для созда�
 - Отображение результата пользователю.
 - Использование выбранных параметров генерации.
 
-Подробное описание: [Генерация пароля](https://github.com/JUSUKE-MOMENT/project/wiki/Feature-Password-Generation)
+Подробное описание: [Генерация пароля](Feature‐Password‐Generation)
 
 ### FR-02. Настройка длины пароля
 
@@ -35,7 +35,7 @@ Password Generator (KeyForge) — веб-приложение для созда�
 - Проверка допустимого диапазона.
 - Генерация пароля указанной длины.
 
-Подробное описание: [Настройка длины](https://github.com/JUSUKE-MOMENT/project/wiki/Feature-Password-Length)
+Подробное описание: [Настройка длины](Feature‐Password‐Length)
 
 ### FR-03. Настройка набора символов
 
@@ -48,7 +48,7 @@ Password Generator (KeyForge) — веб-приложение для созда�
 - Цифры.
 - Специальные символы.
 
-Подробное описание: [Настройка символов](https://github.com/JUSUKE-MOMENT/project/wiki/Feature-Character-Settings)
+Подробное описание: [Настройка символов](Feature‐Character‐Settings)
 
 ### FR-04. Копирование пароля
 
@@ -60,7 +60,7 @@ Password Generator (KeyForge) — веб-приложение для созда�
 - Уведомление об успешном копировании.
 - Обработка ошибок доступа к буферу обмена.
 
-Подробное описание: [Копирование пароля](https://github.com/JUSUKE-MOMENT/project/wiki/Feature-Password-Copy)
+Подробное описание: [Копирование пароля](Feature‐Password‐Copy)
 
 ### FR-05. Переключение темы
 
@@ -73,7 +73,7 @@ Password Generator (KeyForge) — веб-приложение для созда�
 - Сохранение выбранной темы при повторном открытии
   приложения (планируемое требование).
 
-Подробное описание: [Переключение темы](https://github.com/JUSUKE-MOMENT/project/wiki/Feature-Theme-Switcher)
+Подробное описание: [Переключение темы](Feature‐Theme‐Switcher)
 
 ## 3. Архитектурное соответствие
 

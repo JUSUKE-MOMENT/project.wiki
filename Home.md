@@ -19,6 +19,7 @@ Password Generator — веб-приложение для создания сл�
 - [Функциональные требования (Requirements)](Requirements)
 - [Нефункциональные требования](Non‐functional‐requirements)
 - [Архитектура проекта (HLD)](Architecture)
+- [Структурная декомпозиция проекта (WBS)](WBS)
 
 ## Участники
 
